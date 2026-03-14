@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Convite de Aniversário</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background"></div>
+
+
+<div class="convite">
+    <div class="baloes-box">
+
+<div class="balao balao-esq">🎈</div>
+<div class="corda corda-esq"></div>
+
+<div class="balao balao-dir">🎈</div>
+<div class="corda corda-dir"></div>
+
+</div>
+
+<h1>✨ Você está convidado ✨</h1>
+
+<h2>Aniversário de <span>Andrea Barreto</span></h2>
+
+<p class="mensagem">
+Venha comemorar esse dia especial comigo!
+</p>
+
+<div class="info">
+
+<p>📅 Data: 99 de Abril</p>
+<p>⏰ Horário: 99:00</p>
+<p>📍 Local: Local local local</p>
+
+</div>
+
+<button onclick="confirmar()">Confirmar Presença</button>
+
+<div id="campoNome">
+    <input type="text" id="nome" placeholder="Digite seu nome">
+    <button id="enviarBtn" class="botao">Coloque eu nome na lista  </button>
+</div>
+
+<div id="baloes-container"></div>
+<canvas id="confete"></canvas>
+
+
+<div id="baloes"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
